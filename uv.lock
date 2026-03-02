@@ -290,16 +290,14 @@ wheels = [
 
 [[package]]
 name = "mkdocs-revealjs"
-version = "0.0.6"
+version = "0.8.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "babel" },
-    { name = "gitpython" },
     { name = "mkdocs" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c0/7b/072d4a42f3b43c58b0f7d1022e52932dbb7fe0676c5a404063acaa5bad13/mkdocs-revealjs-0.0.6.tar.gz", hash = "sha256:2f21720f446053fa1da5c00e3700e1a73416da84c38409de4f130b9827291580", size = 22356, upload-time = "2023-09-26T10:59:29.66Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c6/5a/ba4b93270cd69012986e3043d30a2175168f87002c0157790aa5ff212bd0/mkdocs_revealjs-0.8.2.tar.gz", hash = "sha256:e4b2731a9f296497e8f6ed13799995e0a89f810498c863c9482a6772d806a926", size = 53963, upload-time = "2026-02-28T17:37:35.273Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/86/92/dadc9e459116493a08b6df6156a6d4baa3d16ca655e12fbf51e7149d8467/mkdocs_revealjs-0.0.6-py3-none-any.whl", hash = "sha256:3545d7a0c3d953d0fd853caa2e10019f29c3e7be0b1a1afd2da91183e2af20d7", size = 22813, upload-time = "2023-09-26T10:59:26.889Z" },
+    { url = "https://files.pythonhosted.org/packages/89/ec/b9d6a183fc114209ce06643f844807823bd9597a76ff621af1aeed9560f4/mkdocs_revealjs-0.8.2-py3-none-any.whl", hash = "sha256:b0660dbca855261aaa257be5ae1ca94365ce1c0cbf842bcbae35e3fb23a4bf1d", size = 54873, upload-time = "2026-02-28T17:37:34.247Z" },
 ]
 
 [[package]]
